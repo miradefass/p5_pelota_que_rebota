@@ -1,6 +1,6 @@
 class Pelota{
 	constructor(){
-		this.diam = random(50, 200);
+		this.diam = random(50, 100);
 		this.rad = this.diam /2;
 
 		this.posx = random(this.rad, width - this.rad);
@@ -9,7 +9,7 @@ class Pelota{
 		this.velx = random(-5, 5);
 		this.vely = random(-5, 5);
 
-		this.nuevoColor = color(random(10,50), random(10, 150), random(200, 250), 100);
+		this.nuevoColor = color(random(10,50), random(10, 150), random(200, 150), 100);
 	}
 
 	actualizar(){
